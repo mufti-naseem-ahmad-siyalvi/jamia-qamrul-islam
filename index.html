@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jamia Qamrul Islam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
@@ -61,6 +62,12 @@ button.danger{background:#a52b2b;color:#fff;border:none;padding:8px 12px;border-
 .result-top{background:linear-gradient(120deg,#fffdf5,#fff 50%,#f8f1dc);color:#07553d;border-bottom:3px solid #c7a02e;padding:14px 18px 10px}
 .result-top:after{display:none}.result-brand-row{display:grid;grid-template-columns:125px 1fr;align-items:center;gap:12px;max-width:760px;margin:auto}.result-logo{width:115px;height:125px;object-fit:contain;mix-blend-mode:multiply}.result-title{text-align:center}.result-title .result-urdu{font-family:Georgia,'Noto Naskh Arabic',serif;font-size:27px;font-weight:bold;color:#07553d;line-height:1.25;margin-bottom:2px}.result-title h1{font-family:Georgia,serif;font-size:29px;color:#07553d;margin:3px 0;letter-spacing:.2px}.result-title .small{color:#ad811b;font-size:14px;letter-spacing:1.4px;font-weight:bold}.result-title p{color:#07553d;font-family:Georgia,serif;font-weight:bold;font-size:14px;margin:5px 0}.result-flourish{color:#c39a2d;font-size:13px;letter-spacing:1px}.result-body{padding:16px 18px 18px;background:linear-gradient(0deg,rgba(255,253,245,.9),rgba(255,255,255,.96))}.result-card:before{font-size:52px;color:rgba(7,85,61,.055);transform:translate(-50%,-50%) rotate(-28deg)}.student-info{border:2px solid #c9a33c;border-radius:8px}.student-info-row{grid-template-columns:145px 1fr}.student-info-row strong{background:#07553d;color:#fff;padding:9px 12px;border-right:3px solid #d4af37}.student-info-row span{padding:9px 12px;background:rgba(247,248,243,.9)}.photo-box{border:4px solid #c9a33c;border-radius:0;width:145px;height:165px;background:#fff}.marks-title{background:#07553d;color:#fff4bd;text-align:center;border:2px solid #c9a33c;border-radius:22px;padding:8px 12px;margin:0 auto 8px;max-width:460px;letter-spacing:.5px}.marks-table{border:2px solid #07553d;border-radius:10px;overflow:hidden;margin-bottom:13px}.marks-table th{background:#07553d;color:#fff7d8;border-color:#c9a33c;padding:9px 6px}.marks-table td{padding:9px 6px;background:rgba(255,255,255,.82);font-size:15px}.marks-table tbody tr:nth-child(even) td{background:#eef3ef}.summary{gap:7px;margin:14px 0}.summary-box{border:3px double #c9a33c;border-radius:0;background:#fffdf5;padding:9px 3px;box-shadow:inset 0 0 0 2px #f4e8c4}.summary-box label{font-family:Georgia,serif;font-size:10px;letter-spacing:.4px}.summary-box strong{color:#07553d;font-family:Georgia,serif;font-size:21px}.status{background:#07553d;color:#fff3bb;border:3px double #d4af37;border-radius:22px;font-size:23px;font-weight:bold;letter-spacing:2px;padding:5px 38px}.result-signatures{display:grid;grid-template-columns:1fr 1fr;gap:65px;margin:30px 25px 8px}.signature{text-align:center;color:#073f2f;font-family:Georgia,serif;font-size:14px}.signature-line{display:block;border-top:2px solid #c7a02e;margin:0 0 7px;height:1px}.signature strong{font-weight:bold}.result-footer{display:none}
 @media(max-width:650px){.result-card{padding:5px;border-width:5px;border-radius:18px}.result-brand-row{grid-template-columns:75px 1fr;gap:6px}.result-logo{width:72px;height:88px}.result-title .result-urdu{font-size:19px}.result-title h1{font-size:18px}.result-title .small{font-size:9px;letter-spacing:.5px}.result-title p{font-size:10px}.result-flourish{font-size:8px}.result-body{padding:10px 7px}.student-head{grid-template-columns:1fr 92px;gap:7px}.photo-box{width:92px;height:120px}.student-info-row{grid-template-columns:95px 1fr}.student-info-row strong,.student-info-row span{font-size:10px;padding:7px 5px}.marks-table th,.marks-table td{font-size:10px;padding:6px 2px}.summary-box strong{font-size:15px}.summary-box label{font-size:8px}.result-signatures{gap:25px;margin:22px 8px 8px}.signature{font-size:11px}.status{font-size:18px;padding:4px 22px}}
+
+/* Added local admission and admin tools */
+.urdu,.admission-form,.admission-form label,.admission-form h2,.admission-form h3,.admission-form input,.admission-form select,.admission-form textarea,.admission-print,.admission-print *{font-family:'Noto Nastaliq Urdu',serif;direction:rtl}
+.admission-form{line-height:2}.admission-form label{display:block;color:#07553d;font-weight:600;margin-top:7px}.admission-form input,.admission-form select,.admission-form textarea{text-align:right}.admission-form textarea{width:100%;min-height:75px;padding:10px;border:1px solid #cdd6d0;border-radius:8px}.admission-photo-preview{width:105px;height:125px;object-fit:cover;border:2px solid #c7a43a}.admission-record,.local-tool-row{border:1px solid #dce5df;border-radius:8px;padding:10px;margin:8px 0;background:#fff}.local-tool-row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.admission-print{background:#fff;color:#17251e;padding:8mm;max-width:190mm;margin:auto;line-height:2}.admission-print .ad-head{text-align:center;border-bottom:3px double #0b694b;padding-bottom:8px;margin-bottom:12px}.admission-print h1{color:#07553d;font-size:24px}.admission-print .ad-photo{width:30mm;height:36mm;object-fit:cover;border:1px solid #777}.admission-print .ad-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.admission-print .ad-field{border-bottom:1px dotted #777;min-height:32px;padding:3px}.admission-print .ad-rules{margin-top:12px;border-top:1px solid #777;padding-top:8px}
+@media print{@page{size:A4 portrait;margin:10mm}body.admission-print-mode *{visibility:hidden!important}body.admission-print-mode #admissionPrintArea,body.admission-print-mode #admissionPrintArea *{visibility:visible!important}body.admission-print-mode #admissionPrintArea{position:absolute;left:0;top:0;width:100%;max-width:none;margin:0;padding:0}}
+@media(max-width:650px){.admission-print .ad-grid{grid-template-columns:1fr}}
 </style>
 </head>
 
@@ -89,6 +96,7 @@ alt="Jamia Qamrul Islam Logo">
 <button onclick="showSection('result')">Student Result</button>
 <button onclick="showSection('admin')">Admin</button>
 <button onclick="showSection('notice')">Notice</button>
+<button onclick="showSection('admission')">New Admission (نیا داخلہ)</button>
 </nav>
 
 </header>
@@ -604,6 +612,8 @@ Save Student
 </div>
 
 
+<div class="card"><h2>Slider Images Management</h2><p class="file-note">اضافی تصاویر صرف اسی موبائل کے Local Storage میں محفوظ ہوں گی۔ اصل تصاویر برقرار رہیں گی۔</p><input id="sliderUploadInput" type="file" accept="image/*" multiple><button class="primary" onclick="addLocalSliderImages()">Upload Slider Images</button><div id="sliderManageList"></div></div>
+
 <div class="card">
 
 <button class="danger"
@@ -618,6 +628,10 @@ Admin Logout
 
 </section>
 
+
+<!-- NEW ADMISSION -->
+<section id="admission" class="section"><div class="card" id="admissionLoginPrompt"><h2>New Admission</h2><p>داخلہ فارم کھولنے کے لیے پہلے ایڈمن لاگ اِن کریں۔</p><button class="primary" onclick="showSection('admin')">Admin Login</button></div><div class="card admission-form" id="admissionFormCard" style="display:none"><h2>جامعہ قمر الاسلام — داخلہ فارم</h2><p class="urdu">براہِ کرم تمام معلومات صاف اور درست درج کریں۔</p><form id="admissionForm" onsubmit="saveAdmission(event)"><input type="hidden" id="admissionEditId"><div class="info-grid">
+<div><label>طالب علم کا نام</label><input id="adName" required></div><div><label>ولدیت</label><input id="adFather" required></div><div><label>ذات</label><input id="adCaste"></div><div><label>والد کا پیشہ</label><input id="adFatherOccupation"></div><div><label>والد / سرپرست کا شناختی کارڈ نمبر</label><input id="adFatherCnic"></div><div><label>شناختی کارڈ / ب فارم نمبر</label><input id="adBform"></div><div><label>رول / داخلہ نمبر</label><input id="adRoll"></div><div><label>تاریخ پیدائش</label><input id="adDob" type="date"></div><div><label>درجہ / جماعت</label><select id="adClass"><option value="">جماعت منتخب کریں</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>حفظ القرآن</option><option>نورانی قاعدہ</option></select></div><div><label>سابقہ تعلیم</label><input id="adPrevious"></div><div><label>سابقہ دینی تعلیم</label><input id="adReligiousEducation"></div><div><label>سابقہ مدرسہ / اسکول</label><input id="adPreviousSchool"></div><div><label>والد / سرپرست کا موبائل نمبر</label><input id="adContact" type="tel"></div><div><label>متبادل رابطہ نمبر</label><input id="adGuardianContact" type="tel"></div><div><label>داخلہ کی تاریخ</label><input id="adDate" type="date"></div><div><label>سرپرست کا نام</label><input id="adGuardian"></div></div><label>مستقل پتہ</label><textarea id="adPermanentAddress"></textarea><label>موجودہ / مکمل پتہ</label><textarea id="adAddress"></textarea><label>دیگر ضروری معلومات</label><textarea id="adOther"></textarea><label>طالب علم کی تصویر</label><input id="adPhoto" type="file" accept="image/*"><img id="adPhotoPreview" class="admission-photo-preview" alt="تصویر کا پیش منظر" hidden><p class="file-note">تصویر کم سائز میں محفوظ ہوگی۔</p><button class="primary" type="submit">داخلہ محفوظ کریں</button> <button class="gold" type="button" onclick="resetAdmissionForm()">نیا فارم</button><div id="admissionMessage" class="message"></div></form></div><div class="card" id="admissionRecordsAdmin" style="display:none"><h2 class="urdu">محفوظ شدہ داخلہ ریکارڈ</h2><div id="admissionRecordsList"></div></div></section>
 
 <!-- ================= NOTICE ================= -->
 
@@ -743,21 +757,14 @@ JSON.stringify(students)
 
 /* ================= NAVIGATION ================= */
 
-function renderNotices(){
- const items=JSON.parse(localStorage.getItem("jamiaNotices")||"[]");
- const html=items.length?items.slice().reverse().map(n=>`<div class="notice">${escapeHTML(n)}</div>`).join(""):'<div class="notice">No notices have been published yet.</div>';
- const board=document.getElementById("noticeList");if(board)board.innerHTML=html;
- const home=document.getElementById("homeNoticeList");if(home)home.innerHTML=html;
-}
-function saveNotice(){
- const field=document.getElementById("noticeEditor"),value=(field.value||"").trim();
- if(!value){document.getElementById("noticeSaveMessage").textContent="Please write a notice first.";return;}
- const items=JSON.parse(localStorage.getItem("jamiaNotices")||"[]");items.push(value);localStorage.setItem("jamiaNotices",JSON.stringify(items));
- field.value="";document.getElementById("noticeSaveMessage").textContent="Notice published.";renderNotices();
-}
+function getNoticeItems(){try{return JSON.parse(localStorage.getItem("jamiaNotices")||"[]").map((n,i)=>typeof n==="string"?{id:"legacy-"+i,text:n}:n).filter(n=>n&&n.text);}catch(e){return [];}}
+function isJamiaAdmin(){return !!(jamiaAdminToken||sessionStorage.getItem("jamiaAdminToken"));}
+function renderNotices(){const items=getNoticeItems();const board=items.length?items.slice().reverse().map(n=>`<div class="notice">${escapeHTML(n.text)}${isJamiaAdmin()?`<div style="text-align:left;margin-top:8px"><button class="danger" onclick="deleteNotice('${String(n.id).replace(/[^a-zA-Z0-9_-]/g,"")}')">Delete Notice</button></div>`:""}</div>`).join(""):'<div class="notice">No notices have been published yet.</div>';const home=items.length?items.slice().reverse().map(n=>`<div class="notice">${escapeHTML(n.text)}</div>`).join(""):'<div class="notice">No notices have been published yet.</div>';const b=document.getElementById("noticeList"),h=document.getElementById("homeNoticeList");if(b)b.innerHTML=board;if(h)h.innerHTML=home;}
+function saveNotice(){if(!isJamiaAdmin()){alert("Please login as admin first.");return;}const field=document.getElementById("noticeEditor"),value=(field.value||"").trim();if(!value){document.getElementById("noticeSaveMessage").textContent="Please write a notice first.";return;}const items=getNoticeItems();items.push({id:"n"+Date.now(),text:value});localStorage.setItem("jamiaNotices",JSON.stringify(items));field.value="";document.getElementById("noticeSaveMessage").textContent="Notice published.";renderNotices();}
+function deleteNotice(id){if(!isJamiaAdmin()||!confirm("کیا آپ یہ نوٹس حذف کرنا چاہتے ہیں؟"))return;localStorage.setItem("jamiaNotices",JSON.stringify(getNoticeItems().filter(n=>n.id!==id)));renderNotices();}
 
 function showSection(id){
-
+if(id==="admission"&&!isJamiaAdmin()){id="admin";alert("داخلہ فارم کے لیے پہلے ایڈمن لاگ اِن کریں۔");}
 document.querySelectorAll(".section")
 .forEach(s=>s.classList.remove("active"));
 
@@ -1355,6 +1362,8 @@ async function adminLogin(){
     document.getElementById("adminPanel").style.display="block";
     document.getElementById("adminPass").value="";
     await loadStudentList();
+    document.getElementById("admissionFormCard").style.display="block";document.getElementById("admissionLoginPrompt").style.display="none";
+    renderAdmissionRecords();renderSliderManager();renderNotices();
     showMessage("adminMessage","Admin login successful.","success");
   }catch(error){
     jamiaAdminToken="";sessionStorage.removeItem("jamiaAdminToken");
@@ -1372,6 +1381,8 @@ function adminLogout(){
   document.getElementById("adminLoginBox").style.display="block";
   document.getElementById("adminUser").value="";
   document.getElementById("adminPass").value="";
+  document.getElementById("admissionFormCard").style.display="none";document.getElementById("admissionLoginPrompt").style.display="block";
+  renderAdmissionRecords();renderSliderManager();renderNotices();
 }
 
 /* ================= ADD STUDENT ================= */
@@ -1532,98 +1543,20 @@ document.getElementById("engEnabled").checked=true;
 document.getElementById("urduEnabled").checked=true;
 document.getElementById("mathEnabled").checked=true;
 document.getElementById("quranEnabled").checked=true;
-document.getElementById("namazEnabled").checked=true;
+
 
 }
 
 
 /* ================= AUTOMATIC IMAGE SLIDER ================= */
-
-const slides=[
-...document.querySelectorAll(".slide")
-];
-
-const dotsBox=
-document.getElementById("sliderDots");
-
-const caption=
-document.getElementById("sliderCaption");
-
-
-const captions=[
-
-"Welcome to Jamia Qamrul Islam",
-
-"Morning Assembly",
-
-"Jamia Qamrul Islam Courses",
-
-"Madrasa Schedule"
-
-];
-
-
-let currentSlide=0;
-
-
-slides.forEach((s,i)=>{
-
-const d=
-document.createElement("span");
-
-d.className=
-"slider-dot"+
-(i===0?" active":"");
-
-d.onclick=()=>{
-showSlide(i)
-};
-
-dotsBox.appendChild(d);
-
-});
-
-
-function showSlide(i){
-
-currentSlide=
-(i+slides.length)%slides.length;
-
-
-slides.forEach(
-(s,n)=>
-s.classList.toggle(
-"active",
-n===currentSlide
-)
-);
-
-
-document
-.querySelectorAll(".slider-dot")
-.forEach(
-(d,n)=>
-d.classList.toggle(
-"active",
-n===currentSlide
-)
-);
-
-
-caption.textContent=
-captions[currentSlide];
-
-}
-
-
-setInterval(
-()=>{
-showSlide(currentSlide+1)
-},
-4000
-);
-
-
+const campusSlider=document.getElementById("campusSlider"),dotsBox=document.getElementById("sliderDots"),caption=document.getElementById("sliderCaption");
+const originalCaptions=["Welcome to Jamia Qamrul Islam","Morning Assembly","Jamia Qamrul Islam Courses","Madrasa Schedule"];let slides=[],captions=[],currentSlide=0;
+function refreshSlider(){const extra=JSON.parse(localStorage.getItem("jamiaExtraSliderImages")||"[]");document.querySelectorAll(".local-slide").forEach(x=>x.remove());extra.forEach(x=>{const d=document.createElement("div");d.className="slide local-slide";const im=document.createElement("img");im.src=x.data;im.alt=x.name||"Jamia activity";d.appendChild(im);campusSlider.insertBefore(d,caption);});slides=[...document.querySelectorAll("#campusSlider .slide")];captions=[...originalCaptions,...extra.map(x=>x.name||"Jamia Activities")];dotsBox.innerHTML="";slides.forEach((x,i)=>{const dot=document.createElement("span");dot.className="slider-dot"+(i===0?" active":"");dot.onclick=()=>showSlide(i);dotsBox.appendChild(dot);});currentSlide=Math.min(currentSlide,slides.length-1);showSlide(currentSlide);renderSliderManager();}
+function showSlide(i){if(!slides.length)return;currentSlide=(i+slides.length)%slides.length;slides.forEach((x,n)=>x.classList.toggle("active",n===currentSlide));document.querySelectorAll("#sliderDots .slider-dot").forEach((x,n)=>x.classList.toggle("active",n===currentSlide));caption.textContent=captions[currentSlide]||"Jamia Qamrul Islam Activities";}
+function compressImageFile(file,maxSide=1400,quality=.7){return new Promise((resolve,reject)=>{const r=new FileReader();r.onerror=reject;r.onload=()=>{const im=new Image();im.onerror=reject;im.onload=()=>{const scale=Math.min(1,maxSide/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*scale);c.height=Math.round(im.height*scale);c.getContext("2d").drawImage(im,0,0,c.width,c.height);resolve(c.toDataURL("image/jpeg",quality));};im.src=r.result;};r.readAsDataURL(file);});}
+async function addLocalSliderImages(){if(!isJamiaAdmin()){alert("Admin login required.");return;}const input=document.getElementById("sliderUploadInput"),files=[...(input.files||[])];if(!files.length){alert("تصویر منتخب کریں۔");return;}const items=JSON.parse(localStorage.getItem("jamiaExtraSliderImages")||"[]");try{for(const f of files)items.push({id:"s"+Date.now()+Math.random().toString(16).slice(2,6),name:f.name.replace(/\.[^.]+$/,""),data:await compressImageFile(f)});localStorage.setItem("jamiaExtraSliderImages",JSON.stringify(items));input.value="";refreshSlider();alert("تصاویر محفوظ ہو گئیں۔");}catch(e){alert("Local Storage بھر گئی ہے۔ کم سائز یا کم تصاویر منتخب کریں۔");}}
+function renderSliderManager(){const box=document.getElementById("sliderManageList");if(!box)return;if(!isJamiaAdmin()){box.innerHTML="";return;}const a=JSON.parse(localStorage.getItem("jamiaExtraSliderImages")||"[]");box.innerHTML=a.map(x=>`<div class="local-tool-row"><span>${escapeHTML(x.name||"Slider image")}</span><button class="danger" onclick="deleteLocalSliderImage('${x.id}')">Delete</button></div>`).join("")||"<p>ابھی کوئی اضافی تصویر محفوظ نہیں۔</p>";}
+function deleteLocalSliderImage(id){if(!isJamiaAdmin()||!confirm("کیا یہ سلائیڈر تصویر حذف کرنی ہے؟"))return;localStorage.setItem("jamiaExtraSliderImages",JSON.stringify(JSON.parse(localStorage.getItem("jamiaExtraSliderImages")||"[]").filter(x=>x.id!==id)));refreshSlider();}
 /* ================= START ================= */
 
 getStudents();
@@ -1994,7 +1927,19 @@ async function studentLogin(){
   }
 }
 
-renderNotices();
+
+/* LOCAL-ONLY ADMISSION RECORDS */
+let admissionPhotoData="";const admissionKeys=["adName","adFather","adCaste","adFatherOccupation","adFatherCnic","adBform","adRoll","adDob","adClass","adPrevious","adReligiousEducation","adPreviousSchool","adContact","adGuardianContact","adDate","adGuardian","adPermanentAddress","adAddress","adOther"];
+function getAdmissions(){try{return JSON.parse(localStorage.getItem("jamiaAdmissions")||"[]");}catch(e){return [];}}
+document.getElementById("adPhoto")?.addEventListener("change",async e=>{if(!e.target.files[0])return;try{admissionPhotoData=await compressImageFile(e.target.files[0],900,.65);const im=document.getElementById("adPhotoPreview");im.src=admissionPhotoData;im.hidden=false;}catch(err){alert("تصویر نہیں پڑھی جا سکی۔");}});
+function resetAdmissionForm(){document.getElementById("admissionForm").reset();document.getElementById("admissionEditId").value="";admissionPhotoData="";document.getElementById("adPhotoPreview").hidden=true;}
+function saveAdmission(e){e.preventDefault();if(!isJamiaAdmin()){alert("Admin login required.");return;}const id=document.getElementById("admissionEditId").value||("a"+Date.now()),all=getAdmissions(),old=all.find(x=>x.id===id),r={id,fields:{},photo:admissionPhotoData||(old?.photo||"")};admissionKeys.forEach(k=>r.fields[k]=document.getElementById(k).value.trim());if(!r.fields.adName||!r.fields.adFather){alert("طالب علم اور والد کا نام ضروری ہے۔");return;}const ix=all.findIndex(x=>x.id===id);if(ix>=0)all[ix]=r;else all.unshift(r);try{localStorage.setItem("jamiaAdmissions",JSON.stringify(all));resetAdmissionForm();renderAdmissionRecords();document.getElementById("admissionMessage").textContent="داخلہ ریکارڈ محفوظ ہو گیا۔";document.getElementById("admissionMessage").style.display="block";}catch(err){alert("موبائل کی Local Storage بھر گئی ہے۔ تصویر کا سائز کم کریں۔");}}
+function renderAdmissionRecords(){const box=document.getElementById("admissionRecordsList"),panel=document.getElementById("admissionRecordsAdmin");if(!box||!panel)return;panel.style.display=isJamiaAdmin()?"block":"none";if(!isJamiaAdmin()){box.innerHTML="";return;}box.innerHTML=getAdmissions().map(r=>`<div class="admission-record"><b>${escapeHTML(r.fields.adName||"")}</b> — ${escapeHTML(r.fields.adFather||"")} | ${escapeHTML(r.fields.adRoll||"")}<div class="local-tool-row"><button class="primary" onclick="openAdmission('${r.id}')">Open / Edit</button><button class="gold" onclick="printAdmission('${r.id}')">Print / PDF</button><button class="danger" onclick="deleteAdmission('${r.id}')">Delete</button></div></div>`).join("")||"<p>ابھی کوئی داخلہ ریکارڈ موجود نہیں۔</p>";}
+function openAdmission(id){if(!isJamiaAdmin())return;const r=getAdmissions().find(x=>x.id===id);if(!r)return;admissionKeys.forEach(k=>document.getElementById(k).value=r.fields[k]||"");document.getElementById("admissionEditId").value=id;admissionPhotoData=r.photo||"";const im=document.getElementById("adPhotoPreview");if(admissionPhotoData){im.src=admissionPhotoData;im.hidden=false;}showSection("admission");}
+function deleteAdmission(id){if(!isJamiaAdmin()||!confirm("کیا یہ داخلہ ریکارڈ اور تصویر حذف کرنی ہے؟"))return;localStorage.setItem("jamiaAdmissions",JSON.stringify(getAdmissions().filter(x=>x.id!==id)));renderAdmissionRecords();}
+function printAdmission(id){if(!isJamiaAdmin())return;const r=getAdmissions().find(x=>x.id===id);if(!r)return;const f=r.fields,labels=[["adName","نام طالب علم"],["adFather","ولدیت"],["adCaste","ذات"],["adFatherOccupation","والد کا پیشہ"],["adFatherCnic","والد / سرپرست کا شناختی کارڈ"],["adBform","طالب علم کا ب فارم"],["adRoll","رول / داخلہ نمبر"],["adDob","تاریخ پیدائش"],["adClass","درجہ"],["adPrevious","سابقہ تعلیم"],["adReligiousEducation","سابقہ دینی تعلیم"],["adPreviousSchool","سابقہ دینی مدرسہ / اسکول"],["adContact","رابطہ نمبر"],["adGuardianContact","متبادل رابطہ"],["adDate","تاریخ داخلہ"],["adGuardian","سرپرست"],["adPermanentAddress","مستقل پتہ"],["adAddress","موجودہ / مکمل پتہ"],["adOther","دیگر معلومات"]],esc=x=>escapeHTML(x||"—"),fields=labels.map(([k,l])=>`<div class="ad-field"><b>${l}:</b> ${esc(f[k])}</div>`).join("");const rules=`<div class="ad-rules"><h3>شرائطِ داخلہ</h3><p>طالب علم وقت کی پابندی کرے اور جامعہ کے تعلیمی و اخلاقی اصولوں کی پابندی کرے۔ تعلیمی اوقات میں مناسب اور صاف لباس ضروری ہے۔ دورانِ تعلیم موبائل فون استعمال کرنے کی اجازت نہیں۔ غیر حاضری یا چھٹی کے لیے انتظامیہ کو اطلاع اور اجازت لینا ضروری ہے۔</p><h3>داخلہ فارم کے ساتھ درج ذیل دستاویزات منسلک کریں</h3><p>(الف) ناظرہ / حفظ القرآن کی سند یا سابقہ تعلیمی سند، جہاں لاگو ہو۔</p><p>(ب) دو عدد پاسپورٹ سائز تصاویر۔</p><p>(ج) والد / سرپرست کے قومی شناختی کارڈ کی فوٹو کاپی۔</p><h3>والدین / سرپرست کا عہد</h3><p>میں درج کردہ معلومات کی درستگی کی تصدیق کرتا/کرتی ہوں اور طالب علم کو جامعہ کے قواعد و ضوابط کی پابندی کروانے کا عہد کرتا/کرتی ہوں۔</p><p style="margin-top:16px">دستخط والد / سرپرست: _____________ &nbsp; تاریخ: __________</p></div>`;let area=document.getElementById("admissionPrintArea");if(!area){area=document.createElement("div");area.id="admissionPrintArea";document.body.appendChild(area);}area.className="admission-print";area.innerHTML=`<div class="ad-head"><h1>جامعہ قمر الاسلام (ٹرسٹ)</h1><p>داخلہ فارم</p><p>رب زدنی علماً</p></div><div style="display:flex;gap:12px;align-items:start;direction:rtl">${r.photo?`<img class="ad-photo" src="${r.photo}">`:""}<div class="ad-grid" style="flex:1">${fields}</div></div>${rules}<div style="display:flex;justify-content:space-between;margin-top:25px"><span>دستخط طالب علم: ________</span><span>دستخط منتظم: ________</span></div>`;document.body.classList.add("admission-print-mode");window.print();setTimeout(()=>document.body.classList.remove("admission-print-mode"),1200);}
+
+refreshSlider();renderNotices();renderAdmissionRecords();
 </script>
 
 </body>
